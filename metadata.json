@@ -1,0 +1,6 @@
+{
+  "name": "Sukhan",
+  "description": "A calm, poetic smart Text-to-Speech app with an AI brain that transforms written text or photo content into poised, heartfelt speech with automatic pacing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

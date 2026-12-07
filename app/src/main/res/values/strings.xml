@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Sukhan</string>
+    <string name="app_tagline">Poetic voice, unhurried</string>
+    <string name="theme_mode_dark">Switch to Light Mode</string>
+    <string name="theme_mode_light">Switch to System Theme</string>
+    <string name="theme_mode_system">Switch to Dark Mode</string>
+    <string name="input_placeholder_text">Write a thought, verse, or note… or attach a photo to read and explain.</string>
+    <string name="input_placeholder_photo">Optional note for this photo…</string>
+    <string name="upload_photo">Photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="photo_attached_hint">Photo attached — will read &amp; explain calmly</string>
+    <string name="generate_speech">Craft Audio</string>
+    <string name="stage_crafting">Understanding with poise…</string>
+    <string name="stage_synthesizing">Shaping calm audio…</string>
+    <string name="auto_pacing_caption">Pacing &amp; pauses arranged naturally (up to 50s)</string>
+    <string name="badge_from_photo">From Photo</string>
+    <string name="badge_from_text">From Text</string>
+    <string name="play_audio">Play audio</string>
+    <string name="pause_audio">Pause audio</string>
+    <string name="save_wav">Save WAV</string>
+    <string name="share_audio">Share</string>
+    <string name="delete_clip">Delete speech</string>
+    <string name="show_words">Read words</string>
+    <string name="hide_words">Hide words</string>
+    <string name="recent_speeches_header">Your Speeches</string>
+    <string name="empty_player_title">A quiet space for spoken words</string>
+    <string name="empty_player_subtitle">Write something or upload a photo. Sukhan will arrange the pauses, warmth, and pacing on its own.</string>
+    <string name="save_success">Audio saved successfully</string>
+    <string name="save_error">Could not save audio file</string>
+    <string name="dismiss_error">Dismiss</string>
+    <string name="selected_photo_desc">Selected photo preview</string>
+    <string name="voice_label">Voice</string>
+    <string name="choose_voice_title">Choose a Voice</string>
+    <string name="choose_voice_subtitle">Six calm tones — tap the speaker to hear a sample</string>
+    <string name="preview_voice_desc">Preview %1$s voice</string>
+    <string name="voice_selected_desc">Selected voice</string>
+</resources>
